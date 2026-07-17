@@ -1,6 +1,5 @@
-# Bài test QA — [Họ và tên của bạn]
+# Bài test QA — [Ma Thị Lợi]
 
-> Hướng dẫn: copy toàn bộ nội dung file này đè lên `README.md` ở gốc repo của bạn, rồi điền vào các phần bên dưới. Xoá hết phần chú thích trong ngoặc vuông và các dòng trích dẫn hướng dẫn như dòng này.
 
 - **Ứng viên:** [Ma Thị Lợi]
 - **Vị trí:** Tester / QA
@@ -31,7 +30,6 @@ em ưu tiên kiểm thử các chức năng có rủi ro cao và ảnh hưởng 
 Trong phạm vi bài này, em chưa tập trung kiểm thử Performance, Security, Accessibility, Cross-browser và API vì đây là các phạm vi kiểm thử chuyên biệt, cần thêm tài liệu kỹ thuật hoặc môi trường phù hợp để thực hiện đầy đủ.
 ## 2. Giả định và điểm chưa rõ trong requirement
 
-[Liệt kê những chỗ tài liệu không nói rõ và cách bạn đã giả định để làm tiếp. Ví dụ trình bày:
 
 | # | Điểm chưa rõ | Giả định của em | Ảnh hưởng tới test case nào |
 | --- | --- | --- | --- |
@@ -42,11 +40,9 @@ Trong phạm vi bài này, em chưa tập trung kiểm thử Performance, Securi
 | 5 | Requirement chưa mô tả hành vi khi người dùng rời khỏi trang mà chưa lưu dữ liệu. | Giả định hệ thống sẽ hiển thị cảnh báo "Bạn có thay đổi chưa được lưu". | TC_CE_006 |
 | 6 | Requirement chưa quy định nội dung và vị trí hiển thị của thông báo validation. | Giả định thông báo lỗi hiển thị gần trường dữ liệu bị lỗi để người dùng dễ nhận biết và sửa. | TC_CE_007 |
 
-Phần này rất quan trọng với chúng tôi. Nếu bạn không tìm thấy điểm nào chưa rõ, hãy nói rõ là bạn đã rà và thấy requirement đủ chi tiết.]
 
 ## 3. Danh sách test case
 
-[Trỏ link tới file test case của bạn, ví dụ:]
 
 - [test-cases/test-cases-tao-su-kien.md](test-cases/test-cases-tao-su-kien.md) — N test case
 
@@ -65,14 +61,11 @@ Phần này rất quan trọng với chúng tôi. Nếu bạn không tìm thấy
 
 ## 4. Bug và vấn đề phát hiện được
 
-[Nếu có, tóm tắt ở đây và trỏ link sang báo cáo chi tiết trong `bug-reports/`:
 
 | # | Tiêu đề | Mức độ | Chi tiết |
 | --- | --- | --- | --- |
 | 1 | [Bug không up được ảnh đúng định dạng] | Major | [bug-reports/bug-001.md](bug-reports/bug-001.md) |
 | 2 | [Bug không import được poster] | Major | [bug-reports/bug-002.md](bug-reports/bug-002.md) |
-
-Nếu không phát hiện bug nào, ghi rõ: "Không phát hiện bug trong phạm vi đã kiểm thử" và nêu ngắn gọn bạn đã kiểm thử tới đâu.]
 
 ## 5. Môi trường kiểm thử
 
@@ -83,4 +76,4 @@ Nếu không phát hiện bug nào, ghi rõ: "Không phát hiện bug trong ph�
 
 ## 6. Ghi chú thêm
 
-[Tuỳ chọn. Bất cứ điều gì bạn muốn chúng tôi biết: hạn chế về thời gian, phần bạn muốn làm sâu hơn nếu có thêm thời gian, đề xuất cải thiện sản phẩm...]
+
