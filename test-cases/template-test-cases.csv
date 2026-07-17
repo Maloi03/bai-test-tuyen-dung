@@ -1,0 +1,17 @@
+Test Case ID,Test Scenario,Type,Priority,Preconditions,Test Steps,Test Data,Expected Result,Notes / Assumptions
+TC_CE_000,"[VÍ DỤ MINH HOẠ - XOÁ DÒNG NÀY KHI NỘP] Không cho phép đặt thời gian kết thúc sớm hơn thời gian bắt đầu",Negative,High,"1. Đã đăng nhập bằng tài khoản có quyền tổ chức sự kiện
+2. Đang ở màn hình /create-event
+3. Các trường bắt buộc khác đã điền hợp lệ","1. Nhập tên sự kiện hợp lệ
+2. Chọn thời gian bắt đầu 20/08/2026 14:00
+3. Chọn thời gian kết thúc 20/08/2026 10:00
+4. Bấm nút Tạo sự kiện","Tên sự kiện: Hội thảo kiểm thử phần mềm 2026
+Thời gian bắt đầu: 20/08/2026 14:00
+Thời gian kết thúc: 20/08/2026 10:00","1. Sự kiện không được tạo
+2. Hiển thị thông báo lỗi tại trường thời gian kết thúc, chỉ rõ phải sau thời gian bắt đầu
+3. Dữ liệu các trường khác được giữ nguyên
+4. Không có sự kiện mới trong danh sách","Tài liệu không nêu rõ chặn ở client hay server; test case không ràng buộc cách hiện thực"
+TC_CE_001,,,,,,,,
+TC_CE_002,,,,,,,,
+TC_CE_003,,,,,,,,
+TC_CE_004,,,,,,,,
+TC_CE_005,,,,,,,,

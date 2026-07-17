@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Excel / Office file tạm
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# Editor
+.vscode/
+.idea/
+*.swp
